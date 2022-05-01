@@ -7,10 +7,11 @@ AudioHaze is a Retrowave themed Soundcloud clone for users to upload, share, and
 * Users can't use certain features without logging in, such as uploading songs, deleting songs, commenting on songs, and editing or deleting song details or comments associated with their account
 * Logged out users are directed to home page
 
-## 2. AudioHaze songs
+## 2. AudioHaze Songs
 * logged in users can upload audio files from their computer
 * logged in users can update the details of songs they have uploaded and delete them
 * all users can view songs that have been uploaded by other users
+* every song has a details page where the song details and user comment discussion for that song can be viewed
 
 ## 3. Song Comments
 * logged in users can post comments on any song
@@ -20,9 +21,5 @@ AudioHaze is a Retrowave themed Soundcloud clone for users to upload, share, and
 ## 4. AudioHAZE Music Player
 * any user can listen to any song that has been uploaded to the site using the music player from any page on the site
 * the music player displays the name of the song, the account/artist who uploaded it, and the track length
-* any user can 
-
-
-## 5. Oraql tags
-* logged in users can add one tag to questions they've posted
-* any user can view questions by tags when clicking on a tag
+* any user can control playback of the currently playing song like playing, pausing, and skipping to a different part of the song
+* any user can click the song title or artist and be taken to the page for that song or artist
