@@ -23,3 +23,17 @@ AudioHaze is a Retrowave themed Soundcloud clone for users to upload, share, and
 * the music player displays the name of the song, the account/artist who uploaded it, and the track length
 * any user can control playback of the currently playing song like playing, pausing, and skipping to a different part of the song
 * any user can click the song title or artist and be taken to the page for that song or artist
+
+## 5. BONUS Albums
+* an uploaded song may be part of a named album collection
+* songs in albums have an order designated by the user who uploaded them
+* the user who uploaded the songs/album can edit the order, album details, and delete songs from the album or the entire album
+* albums have their own pages where all the songs in the album are displayed
+* albums can have an image uploaded to visually represent the album
+* any user can play one of the songs from an album page and the other songs in the album will auto-play in the designated album order
+
+## 6. BONUS Likes
+* logged in users can 'like' a song once
+* a graphic by each song will display how many likes the song has
+* the graphic will indicate to a logged in user if they have liked the song previously
+* a logged in user can click the like button again to remove their like
