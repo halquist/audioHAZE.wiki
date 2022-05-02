@@ -22,6 +22,7 @@ table Songs {
 
 table Comments {
   id int [not null]
+  body text [not null]
   userId int [not null, ref: > Users.id]
   songId int [not null, ref: > Songs.id]
 }
