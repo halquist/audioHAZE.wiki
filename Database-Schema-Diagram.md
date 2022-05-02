@@ -1,4 +1,6 @@
-![dbSchemaMK1](https://user-images.githubusercontent.com/20021488/166167027-2ddb93f1-3c2f-4d09-885d-6562499165d8.png)
+
+![audioHAZE](https://user-images.githubusercontent.com/20021488/166261484-2861ed91-c1d2-4df9-88eb-015aadf9a2fe.png)
+
 
 table Users {
   id int [not null]
