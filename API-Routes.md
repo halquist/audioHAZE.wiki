@@ -66,3 +66,16 @@ Audiohaze uses the following API routes to dynamically update the page
 
 `DELETE /songs`
 
+** Messages
+
+* Get all comments for a particular song
+
+`GET /comments/:id`
+
+* Add new comment
+
+`POST /comments`
+
+* Delete a comment
+
+`DELETE /comments`
