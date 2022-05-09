@@ -1,2 +1,2 @@
-![audioHAZE dbschema final](https://user-images.githubusercontent.com/20021488/167304763-f1dc52d5-7452-4409-ad93-a02df4c1a903.png)
+![audioHAZE schema final](https://user-images.githubusercontent.com/20021488/167432174-35600d5c-3b43-4861-8a3c-e09766400058.png)
 
